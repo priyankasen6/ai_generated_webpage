@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Navigation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- Navigation Bar -->
+  <nav class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <!-- Brand -->
+        <div class="flex-shrink-0">
+          <a href="#" class="text-2xl font-bold text-indigo-600 hover:text-indigo-700 transition-colors">
+            BrandName
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#" class="text-gray-700 font-medium hover:text-indigo-600 transition-colors relative group">
+            Home
+            <span
+              class="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 group-hover:w-full transition-all duration-300"></span>
+          </a>
+          <a href="#" class="text-gray-700 font-medium hover:text-indigo-600 transition-colors relative group">
+            Features
+            <span
+              class="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 group-hover:w-full transition-all duration-300"></span>
+          </a>
+          <a href="#" class="text-gray-700 font-medium hover:text-indigo-600 transition-colors relative group">
+            Pricing
+            <span
+              class="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 group-hover:w-full transition-all duration-300"></span>
+          </a>
+          <a href="#" class="text-gray-700 font-medium hover:text-indigo-600 transition-colors relative group">
+            About
+            <span
+              class="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 group-hover:w-full transition-all duration-300"></span>
+          </a>
+          <a href="#"
+            class="bg-indigo-600 text-white px-6 py-2.5 rounded-lg font-semibold hover:bg-indigo-700 transition-all duration-300 shadow-md hover:shadow-lg">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-button"
+          class="md:hidden text-gray-700 hover:text-indigo-600 focus:outline-none transition-colors">
+          <svg id="menu-icon" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+          <svg id="close-icon" class="w-7 h-7 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 space-y-3 transition-all duration-300">
+        <a href="#"
+          class="block text-gray-700 font-medium hover:text-indigo-600 hover:bg-gray-50 px-4 py-2.5 rounded-lg transition-all">
+          Home
+        </a>
+        <a href="#"
+          class="block text-gray-700 font-medium hover:text-indigo-600 hover:bg-gray-50 px-4 py-2.5 rounded-lg transition-all">
+          Features
+        </a>
+        <a href="#"
+          class="block text-gray-700 font-medium hover:text-indigo-600 hover:bg-gray-50 px-4 py-2.5 rounded-lg transition-all">
+          Pricing
+        </a>
+        <a href="#"
+          class="block text-gray-700 font-medium hover:text-indigo-600 hover:bg-gray-50 px-4 py-2.5 rounded-lg transition-all">
+          About
+        </a>
+        <a href="#"
+          class="block bg-indigo-600 text-white text-center px-4 py-2.5 rounded-lg font-semibold hover:bg-indigo-700 transition-all shadow-md">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-br from-indigo-50 via-white to-gray-50 py-20 md:py-32 px-6 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+
+        <!-- Left Content -->
+        <div class="flex-1 text-center md:text-left">
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight mb-6">
+            Build Amazing
+            <span class="text-indigo-600 block">Products Faster</span>
+          </h1>
+          <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-xl mx-auto md:mx-0 leading-relaxed">
+            Transform your ideas into reality with our powerful platform. Ship faster, scale effortlessly, and delight
+            your customers every step of the way.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+            <a href="#"
+              class="bg-indigo-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-indigo-700 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105">
+              Get Started Free
+            </a>
+            <a href="#"
+              class="bg-white text-indigo-600 px-8 py-4 rounded-lg font-semibold text-lg border-2 border-indigo-600 hover:bg-indigo-50 transition-all duration-300 shadow-md hover:shadow-lg hover:scale-105">
+              Watch Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="flex-1 w-full">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl hover:shadow-3xl transition-all duration-300">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=600&fit=crop"
+              alt="Hero Illustration" class="w-full h-auto object-cover rounded-2xl">
+            <div class="absolute inset-0 bg-gradient-to-tr from-indigo-600/10 to-transparent"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-20 px-6 bg-gray-50">
+    <div class="max-w-7xl mx-auto">
+      <!-- Section Header -->
+      <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          Powerful Features
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Everything you need to build and scale your business with cutting-edge technology and seamless integration.
+        </p>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Feature Card 1 -->
+        <div
+          class="bg-white rounded-xl shadow-md hover:shadow-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:scale-105">
+          <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z">
+              </path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">
+            Lightning Fast
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Experience blazing fast performance with optimized code and cutting-edge infrastructure that delivers
+            results instantly.
+          </p>
+        </div>
+
+        <!-- Feature Card 2 -->
+        <div
+          class="bg-white rounded-xl shadow-md hover:shadow-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:scale-105">
+          <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+              </path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">
+            Secure & Private
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Your data is protected with enterprise-grade security and encryption. We prioritize your privacy above
+            everything else.
+          </p>
+        </div>
+
+        <!-- Feature Card 3 -->
+        <div
+          class="bg-white rounded-xl shadow-md hover:shadow-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:scale-105">
+          <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01">
+              </path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">
+            Easy Customization
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Tailor every aspect to match your brand with intuitive controls and flexible design options that work for
+            you.
+          </p>
+        </div>
+
+        <!-- Feature Card 4 -->
+        <div
+          class="bg-white rounded-xl shadow-md hover:shadow-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:scale-105">
+          <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+              </path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">
+            Advanced Analytics
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Get deep insights into your performance with real-time analytics and comprehensive reporting tools built for
+            growth.
+          </p>
+        </div>
+
+        <!-- Feature Card 5 -->
+        <div
+          class="bg-white rounded-xl shadow-md hover:shadow-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:scale-105">
+          <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+              </path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">
+            Team Collaboration
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Work seamlessly with your team using powerful collaboration tools designed to boost productivity and
+            communication.
+          </p>
+        </div>
+
+        <!-- Feature Card 6 -->
+        <div
+          class="bg-white rounded-xl shadow-md hover:shadow-xl p-8 transition-all duration-300 hover:-translate-y-2 hover:scale-105">
+          <div class="w-14 h-14 bg-indigo-100 rounded-lg flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">
+            Cloud Integration
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            Connect with all your favorite cloud services and tools with seamless integrations that just work out of the
+            box.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-2xl mx-auto">
+      <!-- Section Header -->
+      <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+          Get In Touch
+        </h2>
+        <p class="text-lg text-gray-600">
+          Have a question or want to work together? Drop us a message and we'll get back to you soon.
+        </p>
+      </div>
+
+      <!-- Form Card -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 md:p-10">
+        <form class="space-y-6">
+
+          <!-- Full Name -->
+          <div>
+            <label for="fullname" class="block text-sm font-semibold text-gray-900 mb-2">
+              Full Name
+            </label>
+            <input type="text" id="fullname" name="fullname" required
+              class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600 focus:outline-none transition-all duration-300 text-gray-900"
+              placeholder="John Doe">
+          </div>
+
+          <!-- Email Address -->
+          <div>
+            <label for="email" class="block text-sm font-semibold text-gray-900 mb-2">
+              Email Address
+            </label>
+            <input type="email" id="email" name="email" required
+              class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600 focus:outline-none transition-all duration-300 text-gray-900"
+              placeholder="john@example.com">
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label for="message" class="block text-sm font-semibold text-gray-900 mb-2">
+              Message
+            </label>
+            <textarea id="message" name="message" rows="5" required
+              class="w-full px-4 py-3 rounded-md border border-gray-300 focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600 focus:outline-none transition-all duration-300 text-gray-900 resize-none"
+              placeholder="Tell us about your project..."></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit"
+            class="w-full bg-indigo-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-indigo-700 transition-all duration-300 shadow-lg hover:shadow-2xl hover:scale-105">
+            Send Message
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+
+</html>
